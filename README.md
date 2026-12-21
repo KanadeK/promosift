@@ -103,4 +103,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Bug reports for false positives are espe
 
 ## License
 
-[MIT](LICENSE).
+[MITNC-1.0](LICENSE).
